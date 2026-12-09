@@ -3,7 +3,7 @@
 # Build: docker build -t exoplatform/jmxtrans:latest .
 
 # Stage 1: Builder Stage (download and verify the jmxtrans jar)
-FROM alpine:3@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf AS builder
+FROM alpine:3@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS builder
 
 ARG JMXTRANS_VERSION=272
 ARG JMXTRANS_SHA256=23cd3795e941c4d4624030aab4708d736e74e61f38868ce943e5cfac880ed704
